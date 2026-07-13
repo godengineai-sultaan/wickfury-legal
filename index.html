@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Privacy Policy — Gesture Racer Pro 3D | WICKFURY GAMES</title>
-<meta name="description" content="Privacy Policy for Gesture Racer Pro 3D by WICKFURY GAMES. How the app uses your camera, microphone, and game data." />
+<meta name="description" content="Privacy Policy for Gesture Racer Pro 3D by WICKFURY GAMES. How the app uses your camera, microphone, optional sign-in, and game data." />
 <meta name="robots" content="index, follow" />
 <style>
   :root{
@@ -50,6 +50,7 @@
     background:linear-gradient(180deg,var(--panel),#0f1422);
     border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:18px 0;
   }
+  .card.hi{border-color:#4a3a1a;background:linear-gradient(180deg,#1c1a10,#141019)}
   .tldr{display:grid;grid-template-columns:1fr;gap:0}
   .tldr .row{display:flex;gap:12px;padding:11px 0;border-bottom:1px dashed var(--line)}
   .tldr .row:last-child{border-bottom:0}
@@ -63,7 +64,16 @@
   .pill{display:inline-block;font-size:12px;padding:2px 9px;border-radius:999px;border:1px solid var(--line)}
   .pill.no{color:#ff9b9b;border-color:#5a2a2a;background:#23131a}
   .pill.yes{color:var(--ok);border-color:#234c36;background:#10241a}
+  .pill.opt{color:var(--accent);border-color:#4a3a1a;background:#1c1710}
   .note{color:var(--muted);font-size:13.5px}
+  .steps{counter-reset:s;list-style:none;padding-left:0}
+  .steps li{position:relative;padding:8px 0 8px 40px;border-bottom:1px dashed var(--line)}
+  .steps li:last-child{border-bottom:0}
+  .steps li::before{
+    counter-increment:s;content:counter(s);position:absolute;left:0;top:8px;
+    width:26px;height:26px;border-radius:999px;background:#1c2233;border:1px solid var(--line);
+    color:var(--accent);font-weight:700;font-size:13px;text-align:center;line-height:26px;
+  }
   footer{margin-top:42px;padding-top:18px;border-top:1px solid var(--line);color:var(--muted);font-size:13px;text-align:center}
   code{background:#0c1120;border:1px solid var(--line);border-radius:6px;padding:1px 6px;font-size:13px}
   .anchor{display:block;position:relative;top:-10px;visibility:hidden}
@@ -78,7 +88,7 @@
     <p class="sub">Gesture Racer Pro 3D — Android application</p>
     <div class="meta">
       <span><b>Effective:</b> 23 June 2026</span>
-      <span><b>Last updated:</b> 23 June 2026</span>
+      <span><b>Last updated:</b> 13 July 2026</span>
       <span><b>App ID:</b> com.wickfury.gestureracer</span>
     </div>
   </header>
@@ -86,16 +96,18 @@
   <p class="lead">
     This Privacy Policy explains how <b>WICKFURY GAMES</b> ("we", "us", "our") handles information in
     connection with the mobile game <b>Gesture Racer Pro 3D</b> (the "Game", the "App"). We built this
-    Game to respect your privacy: it runs almost entirely on your device, we operate no game servers,
-    and <b>we do not collect, store, sell, or monetize your personal data.</b>
+    Game to respect your privacy: it runs almost entirely on your device, and <b>unless you choose to
+    sign in for the optional online leaderboard, we do not collect, store, sell, or monetize any personal
+    data about you.</b>
   </p>
 
   <div class="card tldr">
     <div class="row"><div class="ic">📷</div><div class="tx"><b>Camera</b> is used <b>on your device</b> to read your hand gestures so you can steer with your hands. The video is processed locally and is <b>not uploaded to us.</b></div></div>
     <div class="row"><div class="ic">🎙️</div><div class="tx"><b>Microphone</b> is used only during <b>multiplayer voice chat</b>, sent <b>directly to the friend you are racing</b> (peer-to-peer). We never record or store it.</div></div>
     <div class="row"><div class="ic">🤝</div><div class="tx"><b>Multiplayer</b> connects two players <b>device-to-device</b>. Your camera and voice in a match go to your opponent, not to us.</div></div>
+    <div class="row"><div class="ic">🏆</div><div class="tx"><b>Optional sign-in</b> (Google or Facebook) lets you post your score to the <b>online leaderboard</b>. It is the only feature that creates an account — everything else works without one. You can <a href="#delete">delete your account &amp; data</a> at any time.</div></div>
     <div class="row"><div class="ic">💾</div><div class="tx"><b>Game progress &amp; settings</b> (best score, garage, options) are saved <b>only on your device.</b></div></div>
-    <div class="row"><div class="ic">🚫</div><div class="tx"><b>No accounts, no ads, no analytics, no tracking, no data selling.</b></div></div>
+    <div class="row"><div class="ic">🚫</div><div class="tx"><b>No ads, no analytics, no tracking, no data selling — ever.</b></div></div>
   </div>
 
   <h2 id="who">1. Who this policy covers</h2>
@@ -125,14 +137,19 @@
         <td><span class="pill yes">Multiplayer: peer only</span></td>
       </tr>
       <tr>
+        <td><b>Optional account</b><br><span class="note">only if you sign in for the online leaderboard</span></td>
+        <td>If you choose to sign in with Google or Facebook, we receive your <b>email address, name and a unique account identifier</b> from that provider, and store your <b>display name and best scores/times</b> so you can appear on the global leaderboard. Skip sign-in and none of this happens. See <a href="#account">Section 5</a>.</td>
+        <td><span class="pill opt">Optional — stored on our leaderboard database</span></td>
+      </tr>
+      <tr>
         <td><b>Game data</b><br><span class="note">best score, selected car &amp; upgrades, audio/graphics options</span></td>
         <td>Saves your progress and preferences so the Game remembers them next time.</td>
         <td><span class="pill no">No — on-device only</span></td>
       </tr>
       <tr>
         <td><b>Internet connection</b></td>
-        <td>Used <b>only</b> to set up and run a multiplayer match (connecting you to your friend). Single-player works fully offline.</td>
-        <td><span class="pill yes">Multiplayer only</span></td>
+        <td>Used <b>only</b> for the online features: multiplayer matches and, if you sign in, the online leaderboard. Single-player racing works fully offline.</td>
+        <td><span class="pill yes">Online features only</span></td>
       </tr>
     </tbody>
   </table>
@@ -171,16 +188,52 @@
     encrypted in transit).
   </p>
 
-  <h2 id="third">5. Third-party services used to make multiplayer work</h2>
+  <h2 id="account">5. Optional sign-in &amp; the online leaderboard</h2>
   <p>
-    To introduce two devices to each other across the internet, the Game relies on standard real-time
-    connectivity infrastructure. These services help establish the connection; they are not used in
-    single-player. We do not share your name, email, or any account data with them (the Game has no
-    accounts).
+    Gesture Racer Pro 3D includes an <b>optional</b> online leaderboard. You can play every part of the
+    Game — all maps, single-player, the garage, career, and even peer-to-peer multiplayer — <b>without an
+    account</b>. You only create an account if you choose to <b>sign in to post your score</b> to the
+    global leaderboard.
+  </p>
+  <h3>What signing in involves</h3>
+  <ul>
+    <li>You sign in with <b>Google</b> or <b>Facebook</b> (OAuth). We never see or handle your Google/Facebook password.</li>
+    <li>From that provider we receive your <b>email address, your name, and a unique account identifier</b>.</li>
+    <li>We store your <b>display name</b>, your <b>account identifier</b>, and your <b>best scores and lap times per map</b> in our leaderboard database so you can appear on the <b>per-map, all-time and weekly Top&nbsp;50</b> leaderboards. Your display name and score are visible to other players on the leaderboard; your email address is <b>not</b> shown publicly.</li>
+  </ul>
+  <h3>Where it is stored &amp; who processes it</h3>
+  <p>
+    Sign-in and leaderboard data are hosted on our behalf by <b>Supabase</b> (authentication and database).
+    We use these providers purely to operate the leaderboard. We <b>do not sell, rent, or share</b> this
+    information with advertisers or data brokers, and we do <b>not</b> use it for advertising, profiling, or
+    cross-app tracking.
+  </p>
+  <h3>Your choices</h3>
+  <ul>
+    <li>Sign-in is <b>optional</b> and can be skipped entirely — the Game is fully playable without it.</li>
+    <li>You can <b>sign out</b> at any time from the Game.</li>
+    <li>You can <b>delete your account and all associated leaderboard data</b> at any time — see <a href="#delete">Section 9</a>.</li>
+  </ul>
+
+  <h2 id="third">6. Third-party services</h2>
+  <p>
+    The Game relies on a small number of third-party services to power its online features. They are only
+    contacted when you use those features (multiplayer, or signing in to the leaderboard). If you play
+    single-player only and never sign in, none of these services are contacted.
   </p>
   <table>
     <thead><tr><th>Service</th><th>Role</th><th>What it may process</th></tr></thead>
     <tbody>
+      <tr>
+        <td><b>Supabase</b> (auth &amp; database)</td>
+        <td>Hosts the optional sign-in and stores the online leaderboard (display names and scores).</td>
+        <td>Your email address, name, account identifier, and leaderboard scores — only if you choose to sign in.</td>
+      </tr>
+      <tr>
+        <td><b>Google Sign-In</b> / <b>Facebook Login</b> (OAuth)</td>
+        <td>Authenticate you when you choose to sign in, and pass your basic profile (email, name) to the Game.</td>
+        <td>Your Google/Facebook account credentials are handled by them, not us; they share your email and name with the app upon your consent.</td>
+      </tr>
       <tr>
         <td><b>PeerJS Cloud</b> (signaling)</td>
         <td>Acts as a "switchboard" so a player who creates a room and a player who joins by code can find each other and begin a direct connection.</td>
@@ -199,21 +252,20 @@
     </tbody>
   </table>
   <p class="note">
-    These providers process the minimum technical information (such as IP addresses) inherent to making
-    any internet connection. Their handling of that data is governed by their own privacy policies. If
-    you only play single-player, these services are never contacted.
+    Each provider's handling of data is governed by its own privacy policy. We share only the minimum
+    needed to run the feature you chose to use.
   </p>
 
-  <h2 id="notcollect">6. What we do NOT do</h2>
+  <h2 id="notcollect">7. What we do NOT do</h2>
   <ul>
-    <li>We do <b>not</b> require you to create an account, log in, or give us your name, email, or phone number.</li>
+    <li>We do <b>not</b> require an account to play — signing in is optional and only powers the online leaderboard.</li>
     <li>We do <b>not</b> show advertisements or use advertising/marketing SDKs.</li>
     <li>We do <b>not</b> use third-party analytics or tracking SDKs, and we do not build advertising profiles.</li>
     <li>We do <b>not</b> sell, rent, or trade your personal information to anyone.</li>
     <li>We do <b>not</b> record, store, or transmit your camera or microphone to our own servers.</li>
   </ul>
 
-  <h2 id="storage">7. Where your data is stored &amp; how long</h2>
+  <h2 id="storage">8. Where your data is stored &amp; how long</h2>
   <p>
     Your game progress and settings are stored <b>locally on your device</b> (in the app's private
     storage). They remain until you delete them or uninstall the Game. Camera frames used for gesture
@@ -221,73 +273,102 @@
     exist only for the duration of a live match.
   </p>
   <p>
+    If you sign in for the leaderboard, your <b>account (email, name, identifier) and leaderboard scores</b>
+    are stored on our leaderboard database (Supabase) <b>until you ask us to delete them</b> (see
+    <a href="#delete">Section 9</a>). We keep them only for as long as your account is active.
+  </p>
+  <p>
     <b>To erase all locally stored game data:</b> uninstall the Game, or clear its storage in
     <code>Settings → Apps → Gesture Racer → Storage → Clear data</code>.
   </p>
 
-  <h2 id="security">8. Security</h2>
+  <h2 id="delete">9. How to delete your data or account</h2>
+  <div class="card hi">
+    <p style="margin:4px 0"><b>You are always in control of your data.</b></p>
+    <p style="margin:8px 0 0" class="note">There are two kinds of data, and you can remove either:</p>
+  </div>
+  <h3>On-device game data (best score, garage, settings)</h3>
   <p>
-    Multiplayer media and game data are transmitted using encrypted real-time protocols (WebRTC
-    DTLS/SRTP). Because the Game keeps your data on your own device and uses peer-to-peer connections,
-    there is no central database of user data for an attacker to target. No method of transmission over
-    the internet is 100% secure, but we have designed the Game to minimize the data at risk by simply
-    not collecting it.
+    This never leaves your phone. Remove it by uninstalling the Game, or via
+    <code>Settings → Apps → Gesture Racer → Storage → Clear data</code>.
+  </p>
+  <h3>Your leaderboard account (only if you signed in)</h3>
+  <p>
+    To permanently delete your account and <b>all</b> associated data (your display name, account
+    identifier, email, and every leaderboard score) from our servers, request it here:
+  </p>
+  <ol class="steps">
+    <li>Email <a href="mailto:godengine.ai@gmail.com?subject=Delete%20my%20Gesture%20Racer%20account">godengine.ai@gmail.com</a> with the subject <b>"Delete my Gesture Racer account"</b>.</li>
+    <li>Send it from the <b>email address you signed in with</b>, or tell us your <b>leaderboard display name</b>, so we can find your account.</li>
+    <li>We delete your account and all associated leaderboard data <b>within 30 days</b> and email you to confirm. Nothing is retained afterward except where the law requires.</li>
+  </ol>
+  <p class="note">
+    A dedicated deletion page with these steps is also available at
+    <a href="delete-account.html">wickfury-legal/delete-account.html</a>.
   </p>
 
-  <h2 id="children">9. Children's privacy</h2>
+  <h2 id="security">10. Security</h2>
+  <p>
+    Multiplayer media and game data are transmitted using encrypted real-time protocols (WebRTC
+    DTLS/SRTP). Sign-in and leaderboard data are transmitted over encrypted HTTPS connections and stored
+    by our processor (Supabase) with access controls. No method of transmission over the internet is 100%
+    secure, but we minimize the data at risk by collecting as little as possible and only when you opt in.
+  </p>
+
+  <h2 id="children">11. Children's privacy</h2>
   <p>
     Gesture Racer Pro 3D is a general-audience arcade racing game and is <b>not directed to children
     under the age of 13</b> (or the equivalent minimum age in your country). We do not knowingly collect
     personal information from children. Because the Game uses the camera and, in multiplayer, lets two
     invited players see and talk to each other, we recommend that a parent or guardian supervise
     children's use and that children play multiplayer only with people they know. If you believe a child
-    has used the Game in a way that concerns you, contact us at the address below and we will help.
+    has used the Game or created a leaderboard account in a way that concerns you, contact us at the
+    address below and we will delete it.
   </p>
 
-  <h2 id="rights">10. Your privacy rights</h2>
+  <h2 id="rights">12. Your privacy rights</h2>
   <p>
     Depending on where you live (for example, under the EU/UK <b>GDPR</b> or the <b>California CCPA/CPRA</b>),
     you may have rights to access, correct, delete, or restrict processing of personal data, and the
     right not to be discriminated against for exercising them.
   </p>
   <p>
-    Because Gesture Racer does not collect or store your personal data on our servers, in most cases we
-    hold nothing about you to retrieve or delete — your data lives on your device and is fully under your
-    control (uninstall or clear data to remove it). If you have any request or question about your rights,
-    contact us and we will respond in line with applicable law.
+    If you have not signed in, we hold no personal data about you to retrieve or delete — your data lives
+    on your device and is fully under your control. If you have signed in for the leaderboard, you can
+    exercise these rights (including full deletion) as described in <a href="#delete">Section 9</a>, or by
+    contacting us below.
   </p>
   <p class="note">
     We do not "sell" or "share" personal information as those terms are defined under the CCPA/CPRA.
   </p>
 
-  <h2 id="intl">11. International users</h2>
+  <h2 id="intl">13. International users</h2>
   <p>
-    The Game can be played worldwide. In multiplayer, your connection may be routed through the
-    connectivity providers described in <a href="#third">Section 5</a>, whose servers may be located in
-    other countries. The only information involved is the technical data needed to connect your device to
-    your friend's device. By using multiplayer, you understand the connection may cross international
-    networks.
+    The Game can be played worldwide. When you use the online features, your connection and (if you sign
+    in) your leaderboard data may be processed by the providers described in
+    <a href="#third">Section 6</a>, whose servers may be located in other countries, including the United
+    States. By using the online features, you understand this data may cross international networks.
   </p>
 
-  <h2 id="permissions">12. Android permissions explained</h2>
+  <h2 id="permissions">14. Android permissions explained</h2>
   <table>
     <thead><tr><th>Permission</th><th>Why the Game requests it</th></tr></thead>
     <tbody>
       <tr><td><code>CAMERA</code></td><td>Required — your hands are the controls (gesture steering), and to show your video in multiplayer.</td></tr>
       <tr><td><code>RECORD_AUDIO</code></td><td>Used only for multiplayer voice chat. Not used in single-player.</td></tr>
       <tr><td><code>MODIFY_AUDIO_SETTINGS</code></td><td>Lets the Game configure audio for clear in-game voice during multiplayer.</td></tr>
-      <tr><td><code>INTERNET</code></td><td>Used only to connect you to a friend for a multiplayer match. Single-player needs no internet.</td></tr>
+      <tr><td><code>INTERNET</code></td><td>Used only for online features: multiplayer matches and the optional leaderboard. Single-player needs no internet.</td></tr>
     </tbody>
   </table>
 
-  <h2 id="changes">13. Changes to this policy</h2>
+  <h2 id="changes">15. Changes to this policy</h2>
   <p>
     We may update this Privacy Policy if the Game changes (for example, if we add a new feature). When we
     do, we will revise the "Last updated" date at the top and, for significant changes, note it in the
     app's store listing. Continued use of the Game after an update means you accept the revised policy.
   </p>
 
-  <h2 id="contact">14. Contact us</h2>
+  <h2 id="contact">16. Contact us</h2>
   <p>
     If you have any questions, requests, or concerns about this Privacy Policy or your data, contact:
   </p>
